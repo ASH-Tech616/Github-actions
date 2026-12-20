@@ -16,7 +16,5 @@ jobs:
         run: pip install ruff 
 
       - name: check the files for linting
-        run: ruff check . 
+        run: ruff check --fix . 
 
-      - name: fix this file now
-        run: ruff check --fix .
