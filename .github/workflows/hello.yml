@@ -1,0 +1,22 @@
+# workflow
+# Should have a Name 
+name: Hello
+
+#On tells when the workflow should run (give indentations by tab)
+on:
+  workflow_dispatch: 
+# jobs
+# Should be inside the workflow
+jobs:
+  say-hello:
+    # create an ephermal containeer with ubuntu running
+    runs-on: ubuntu-latest
+    #run have the command lol
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
+#steps
+# Should be inside the Jobs
+
+#actions
+# Should be inside the Steps
