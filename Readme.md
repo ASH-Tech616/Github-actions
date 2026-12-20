@@ -1,6 +1,6 @@
-#Github Actions Practice
+# Github Actions Practice
 
-##Concepts
+## Concepts
 
 ## 1. Workflows
 
