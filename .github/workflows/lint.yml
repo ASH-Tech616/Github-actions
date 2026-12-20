@@ -1,0 +1,17 @@
+name: Auto Linear
+
+on:
+  push:
+    paths: "*.py" 
+
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout/Clone the code
+        uses: actions/checkout@v7
+      # THIS step will install the linitng tool
+      - name: Install Linter
+        run: pip install ruff 
+        
