@@ -1,4 +1,4 @@
-name: Auto Linear
+name: Auto Linter
 
 on:
   push:
@@ -14,4 +14,6 @@ jobs:
       # THIS step will install the linitng tool
       - name: Install Linter
         run: pip install ruff 
-        
+
+      - name: check the files for linting
+        run: ruff check . 
