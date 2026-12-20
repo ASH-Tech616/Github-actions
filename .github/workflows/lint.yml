@@ -17,3 +17,6 @@ jobs:
 
       - name: check the files for linting
         run: ruff check . 
+
+      - name: fix this file now
+        run: ruff check --fix .
